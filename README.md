@@ -15,7 +15,7 @@ El sistema recrea de forma digital un esquema de encriptación óptica de doble 
 
 ---
 
-### 💻 Código Fuente Completo (`encriptacion.m`)
+### Código  (`encriptacion.m`)
 
 ```matlab
 clc; clear all; close all;
